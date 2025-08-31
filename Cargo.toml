@@ -1,0 +1,13 @@
+[package]
+name = "stock-rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+js-sys = "0.3.77"
+nom = "8.0.0"
+nom_locate = "5.0.0"
+wasm-bindgen = "0.2.100"
+
+[lib]
+crate-type = ["cdylib"]
